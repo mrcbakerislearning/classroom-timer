@@ -11,7 +11,7 @@
     <!-- Google Fonts for Multi-Theme Skins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Cinzel:wght@600;800;900&family=Mochiy+Pop+One&family=Outfit:wght@300;400;600;700;800&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Cinzel:wght@600;800;900&family=Mochiy+Pop+One&family=Mountains+of+Christmas:wght@700&family=Outfit:wght@300;400;600;700;800&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
     <style>
         /* Base typography & utility defaults */
@@ -215,6 +215,89 @@
             transform: translate(-1px, -1px);
         }
 
+
+        /* ------------------------------------------------------------- */
+        /* SKIN 6: CHRISTMAS (PINE, CRANBERRY & GOLD)                    */
+        /* ------------------------------------------------------------- */
+        body[data-skin="christmas"] {
+            font-family: 'Outfit', sans-serif;
+            background-color: #0b2e1f; /* Deep Pine */
+            background-image:
+                radial-gradient(rgba(255, 255, 255, 0.9) 1.5px, transparent 1.6px),
+                radial-gradient(rgba(255, 255, 255, 0.55) 1px, transparent 1.1px),
+                radial-gradient(ellipse at center, #14532d 0%, #0b2e1f 78%);
+            background-size: 140px 140px, 90px 90px, 100% 100%;
+            background-position: 0 0, 45px 60px, 0 0;
+            color: #fff7e6; /* Warm Cream */
+        }
+        body[data-skin="christmas"] .font-timer {
+            font-family: 'Mountains of Christmas', cursive;
+            color: #fff7e6;
+            text-shadow: 0 0 24px rgba(185, 28, 28, 0.65), 0 0 48px rgba(245, 197, 66, 0.35), 3px 3px 0px #7f1d1d;
+        }
+        body[data-skin="christmas"] .theme-card {
+            background: rgba(6, 40, 26, 0.82);
+            backdrop-filter: blur(12px);
+            border: 2px solid #f5c542; /* Gold */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(185, 28, 28, 0.55);
+            border-radius: 1rem;
+        }
+        body[data-skin="christmas"] .theme-btn {
+            background: #b91c1c; /* Cranberry */
+            border: 1.5px solid #f5c542;
+            color: #fff7e6;
+            border-radius: 0.75rem;
+            font-weight: 700;
+        }
+        body[data-skin="christmas"] .theme-btn:hover {
+            background: #166534; /* Holly Green */
+            border-color: #fff7e6;
+            box-shadow: 0 0 16px rgba(245, 197, 66, 0.55);
+            transform: translateY(-1px);
+        }
+
+        /* ------------------------------------------------------------- */
+        /* SKIN 7: WINTER (FROST, ICE & FIRELIGHT)                       */
+        /* ------------------------------------------------------------- */
+        body[data-skin="winter"] {
+            font-family: 'Outfit', sans-serif;
+            background-color: #0a1628; /* Midnight Slate */
+            background-image:
+                radial-gradient(rgba(255, 255, 255, 0.95) 1.5px, transparent 1.6px),
+                radial-gradient(rgba(186, 230, 253, 0.6) 1px, transparent 1.1px),
+                radial-gradient(ellipse at 50% 110%, rgba(249, 115, 22, 0.28) 0%, transparent 55%),
+                radial-gradient(ellipse at center, #16324f 0%, #0a1628 78%);
+            background-size: 120px 120px, 80px 80px, 100% 100%, 100% 100%;
+            background-position: 0 0, 40px 55px, 0 0, 0 0;
+            color: #e0f2fe; /* Pale Ice */
+        }
+        body[data-skin="winter"] .font-timer {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.04em;
+            color: #f0f9ff;
+            text-shadow: 0 0 22px rgba(56, 189, 248, 0.55), 0 0 46px rgba(224, 242, 254, 0.3), 2px 2px 0px #1e3a5f;
+        }
+        body[data-skin="winter"] .theme-card {
+            background: rgba(15, 42, 67, 0.72);
+            backdrop-filter: blur(14px);
+            border: 1.5px solid rgba(125, 211, 252, 0.65); /* Frost Edge */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 0 18px rgba(186, 230, 253, 0.12);
+            border-radius: 1rem;
+        }
+        body[data-skin="winter"] .theme-btn {
+            background: rgba(30, 64, 100, 0.85);
+            border: 1.5px solid rgba(125, 211, 252, 0.7);
+            color: #e0f2fe;
+            border-radius: 0.75rem;
+            font-weight: 700;
+        }
+        body[data-skin="winter"] .theme-btn:hover {
+            background: #0369a1; /* Deep Ice Blue */
+            border-color: #f0f9ff;
+            box-shadow: 0 0 16px rgba(56, 189, 248, 0.55);
+            transform: translateY(-1px);
+        }
+
         /* General Progress Bar Shimmer & Radial Ring */
         .progress-shimmer {
             position: relative;
@@ -398,6 +481,8 @@
                     <option value="anime">⚡ Manga Action</option>
                     <option value="deco">🏛️ Desert Art Deco</option>
                     <option value="comic">💥 Superhero Comics (60s Marvel)</option>
+                    <option value="christmas">🎄 Christmas</option>
+                    <option value="winter">❄️ Winter Fireside</option>
                 </select>
                 <i data-lucide="chevron-down" class="w-3.5 h-3.5 absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none opacity-70"></i>
             </div>
@@ -412,6 +497,7 @@
                     <option value="heroic">🦸 Heroic Brass Theme</option>
                     <option value="waves">🌊 Ocean Waves</option>
                     <option value="pinknoise">🎧 Pink Noise</option>
+                    <option value="fireplace">🔥 Crackling Fire</option>
                 </select>
                 <i data-lucide="volume-2" class="w-3.5 h-3.5 absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none opacity-70"></i>
             </div>
@@ -554,7 +640,9 @@
                         <button data-set-skin="retro" class="skin-modal-btn p-3 theme-btn text-left">👾 8-Bit Arcade (Pantone 354C)</button>
                         <button data-set-skin="anime" class="skin-modal-btn p-3 theme-btn text-left">⚡ Manga Action</button>
                         <button data-set-skin="deco" class="skin-modal-btn p-3 theme-btn text-left">🏛️ Desert Art Deco</button>
-                        <button data-set-skin="comic" class="skin-modal-btn p-3 theme-btn text-left col-span-2">💥 Superhero Comics (60s Marvel)</button>
+                        <button data-set-skin="comic" class="skin-modal-btn p-3 theme-btn text-left">💥 Superhero Comics (60s Marvel)</button>
+                        <button data-set-skin="christmas" class="skin-modal-btn p-3 theme-btn text-left">🎄 Christmas</button>
+                        <button data-set-skin="winter" class="skin-modal-btn p-3 theme-btn text-left col-span-2">❄️ Winter Fireside</button>
                     </div>
                 </div>
 
@@ -568,6 +656,7 @@
                         <option value="heroic">Heroic Superhero Brass Theme (John Williams Style)</option>
                         <option value="waves">Warm Ocean Waves</option>
                         <option value="pinknoise">Pink Noise (Deep Focus)</option>
+                        <option value="fireplace">Crackling Fireplace</option>
                         <option value="none">Off (Silent)</option>
                     </select>
                 </div>
@@ -847,6 +936,74 @@
 
                 ambientAudioLoop = { stop: () => { pinkNoise.stop(); } };
             }
+            else if (soundType === 'fireplace') {
+                // Low fire rumble: brown noise through a lowpass filter
+                const bufferSize = ctx.sampleRate * 3;
+                const noiseBuffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+                const output = noiseBuffer.getChannelData(0);
+                let lastOut = 0;
+                for (let i = 0; i < bufferSize; i++) {
+                    const white = Math.random() * 2 - 1;
+                    lastOut = (lastOut + (0.02 * white)) / 1.02;
+                    output[i] = lastOut * 3.5;
+                }
+                const rumble = ctx.createBufferSource();
+                rumble.buffer = noiseBuffer;
+                rumble.loop = true;
+
+                const rumbleFilter = ctx.createBiquadFilter();
+                rumbleFilter.type = 'lowpass';
+                rumbleFilter.frequency.value = 320;
+
+                const rumbleGain = ctx.createGain();
+                rumbleGain.gain.value = 0.09;
+
+                // Slow breathing of the flames
+                const lfo = ctx.createOscillator();
+                lfo.frequency.value = 0.13;
+                const lfoGain = ctx.createGain();
+                lfoGain.gain.value = 0.025;
+                lfo.connect(lfoGain);
+                lfoGain.connect(rumbleGain.gain);
+
+                rumble.connect(rumbleFilter);
+                rumbleFilter.connect(rumbleGain);
+                rumbleGain.connect(ctx.destination);
+                rumble.start();
+                lfo.start();
+
+                // Random crackles and pops
+                function crackle() {
+                    const dur = 0.015 + Math.random() * 0.05;
+                    const popBuffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * dur), ctx.sampleRate);
+                    const popData = popBuffer.getChannelData(0);
+                    for (let i = 0; i < popData.length; i++) {
+                        popData[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / popData.length, 2);
+                    }
+                    const pop = ctx.createBufferSource();
+                    pop.buffer = popBuffer;
+
+                    const popFilter = ctx.createBiquadFilter();
+                    popFilter.type = 'bandpass';
+                    popFilter.frequency.value = 700 + Math.random() * 2600;
+                    popFilter.Q.value = 1.1;
+
+                    const popGain = ctx.createGain();
+                    const big = Math.random() < 0.06;
+                    popGain.gain.value = big ? 0.35 + Math.random() * 0.25 : 0.04 + Math.random() * 0.16;
+
+                    pop.connect(popFilter);
+                    popFilter.connect(popGain);
+                    popGain.connect(ctx.destination);
+                    pop.start();
+                }
+                const crackleTimer = setInterval(() => {
+                    if (Math.random() < 0.55) crackle();
+                    if (Math.random() < 0.18) setTimeout(crackle, 40 + Math.random() * 160);
+                }, 110);
+
+                ambientAudioLoop = { interval: crackleTimer, stop: () => { clearInterval(crackleTimer); rumble.stop(); lfo.stop(); } };
+            }
         }
 
         function playAlarmSound(alarmType) {
@@ -1004,7 +1161,7 @@
             canvas.height = window.innerHeight;
 
             particles = [];
-            const count = state.skin === 'retro' ? 40 : state.skin === 'anime' ? 50 : 30;
+            const count = state.skin === 'retro' ? 40 : state.skin === 'anime' ? 50 : state.skin === 'christmas' ? 60 : state.skin === 'winter' ? 75 : 30;
 
             for (let i = 0; i < count; i++) {
                 particles.push({
@@ -1012,7 +1169,7 @@
                     y: Math.random() * canvas.height,
                     radius: Math.random() * (state.skin === 'aura' ? 80 : 4) + 2,
                     vx: (Math.random() - 0.5) * 1.5,
-                    vy: (Math.random() - 0.5) * 1.5,
+                    vy: (state.skin === 'christmas' || state.skin === 'winter') ? 0.4 + Math.random() * 1.1 : (Math.random() - 0.5) * 1.5,
                     color: getParticleColor(state.skin),
                     alpha: Math.random() * 0.5 + 0.2
                 });
@@ -1034,6 +1191,12 @@
             } else if (skin === 'deco') {
                 const colors = ['rgba(224, 122, 95, ', 'rgba(208, 106, 76, ', 'rgba(42, 157, 143, '];
                 return colors[Math.floor(Math.random() * colors.length)];
+            } else if (skin === 'christmas') {
+                const colors = ['rgba(255, 255, 255, ', 'rgba(255, 247, 230, ', 'rgba(245, 197, 66, ', 'rgba(248, 113, 113, '];
+                return colors[Math.floor(Math.random() * colors.length)];
+            } else if (skin === 'winter') {
+                const colors = ['rgba(255, 255, 255, ', 'rgba(224, 242, 254, ', 'rgba(186, 230, 253, ', 'rgba(125, 211, 252, '];
+                return colors[Math.floor(Math.random() * colors.length)];
             } else {
                 const colors = ['rgba(10, 49, 97, ', 'rgba(76, 154, 42, ', 'rgba(162, 0, 3, ', 'rgba(255, 199, 44, '];
                 return colors[Math.floor(Math.random() * colors.length)];
@@ -1048,7 +1211,9 @@
                 p.y += p.vy;
 
                 if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
-                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                if (state.skin === 'christmas' || state.skin === 'winter') {
+                    if (p.y > canvas.height + 6) { p.y = -6; p.x = Math.random() * canvas.width; }
+                } else if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
 
                 ctx.beginPath();
                 ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
@@ -1128,6 +1293,18 @@
                     <stop offset="66%" stop-color="#a20003" />
                     <stop offset="100%" stop-color="#ffc72c" />
                 `;
+            } else if (skinName === 'christmas') {
+                stopsHTML = `
+                    <stop offset="0%" stop-color="#b91c1c" />
+                    <stop offset="50%" stop-color="#f5c542" />
+                    <stop offset="100%" stop-color="#16a34a" />
+                `;
+            } else if (skinName === 'winter') {
+                stopsHTML = `
+                    <stop offset="0%" stop-color="#0369a1" />
+                    <stop offset="50%" stop-color="#38bdf8" />
+                    <stop offset="100%" stop-color="#e0f2fe" />
+                `;
             }
             ringGrad.innerHTML = stopsHTML;
         }
@@ -1166,6 +1343,17 @@
                 state.alarmSound = 'hero-fanfare';
                 mainProgressBar.className = 'h-full rounded-lg bg-gradient-to-r from-[#0a3161] via-[#6b2d82] via-[#4c9a2a] via-[#a20003] to-[#ffc72c] w-full transition-all duration-300 progress-shimmer flex items-center justify-end pr-3';
                 topProgressBar.className = 'h-full bg-gradient-to-r from-[#0a3161] via-[#4c9a2a] to-[#ffc72c] w-full transition-all duration-300 progress-shimmer';
+            } else if (skinName === 'christmas') {
+                logoIcon.setAttribute('data-lucide', 'tree-pine');
+                state.alarmSound = 'singing-bowl';
+                mainProgressBar.className = 'h-full rounded-lg bg-gradient-to-r from-[#b91c1c] via-[#f5c542] to-[#16a34a] w-full transition-all duration-300 progress-shimmer flex items-center justify-end pr-3';
+                topProgressBar.className = 'h-full bg-gradient-to-r from-[#b91c1c] via-[#f5c542] to-[#16a34a] w-full transition-all duration-300 progress-shimmer';
+            } else if (skinName === 'winter') {
+                logoIcon.setAttribute('data-lucide', 'snowflake');
+                state.alarmSound = 'singing-bowl';
+                mainProgressBar.className = 'h-full rounded-lg bg-gradient-to-r from-[#0369a1] via-[#38bdf8] to-[#e0f2fe] w-full transition-all duration-300 progress-shimmer flex items-center justify-end pr-3';
+                topProgressBar.className = 'h-full bg-gradient-to-r from-[#0369a1] via-[#38bdf8] to-[#e0f2fe] w-full transition-all duration-300 progress-shimmer';
+                setAmbientSound('fireplace');
             }
 
             updateRingGradient(skinName);
